@@ -23,3 +23,8 @@ Edit actor
 
 ![image](https://user-images.githubusercontent.com/19685849/159638190-ca690bef-2908-4de2-946e-c184a6d66fda.png)
 
+Location list
+
+![image](https://user-images.githubusercontent.com/19685849/159639690-1d6e8f31-0d08-43aa-b28a-e147977387e9.png)
+
+
